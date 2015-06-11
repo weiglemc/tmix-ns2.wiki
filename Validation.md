@@ -38,4 +38,4 @@ Validation Graphs
 * [Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsLossless) - original, testbed, Full-TCP, One-Way TCP
 * [Lossy](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsLossy) - original, testbed, Full-TCP, One-Way TCP
 * [Full-TCP Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsFullLossless) - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
-* [One-way TCP Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsFullLossy) - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
+* [One-way TCP Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsOnewayLossless) - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
