@@ -1,8 +1,12 @@
-#summary Tmix in ns-2 Lossy validation graphs.
+#Lossy Validation Graphs#
 
-==Lossy Graphs==
-
-|| [http://code.google.com/p/tmix-ns2/wiki/LossyActiveConns http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/active-conns-small.png] || [http://code.google.com/p/tmix-ns2/wiki/LossyGoodput http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/goodput-small.png] ||
-|| [http://code.google.com/p/tmix-ns2/wiki/LossyParrivalsDst http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/parrivals-dst-small.png] || [http://code.google.com/p/tmix-ns2/wiki/LossyParrivalsSrc http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/parrivals-src-small.png] ||
-|| [http://code.google.com/p/tmix-ns2/wiki/LossyRsptm http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/rsptm-small.png] || [http://code.google.com/p/tmix-ns2/wiki/LossyRtt http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/rtt-small.png] ||
-|| [http://code.google.com/p/tmix-ns2/wiki/LossyTputDst http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/tput-dst-small.png] || [http://code.google.com/p/tmix-ns2/wiki/LossyTputSrc http://tmix-ns2.googlecode.com/svn/wiki/ns2-graphs/lossy/tput-src-small.png] ||
+<table>
+<tr><td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/active-conns.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/active-conns-small.png"></a></td>
+<td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/goodput.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/goodput-small.png"></a></td></tr>
+<tr><td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/parrivals-dst.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/parrivals-dst-small.png"></a></td>
+<td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/parrivals-src.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/parrivals-src-small.png"></a></td></tr>
+<tr><td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/rsptm.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/rsptm-small.png"></a></td>
+<td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/rtt.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/rtt-small.png"></a></td></tr>
+<tr><td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/tput-dst.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/tput-dst-small.png"></a></td>
+<td><a href="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/tput-src.png"><img src="http://www.cs.odu.edu/~mweigle/research/tmix/ns2-graphs-github/lossy/tput-src-small.png"></a></td></tr>
+</table>
