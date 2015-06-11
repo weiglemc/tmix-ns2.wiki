@@ -1,4 +1,4 @@
-#Tmix in ns-2 runtime graphs#
+#Runtime Results#
 
 Experiments were run on a machine with 2 Quad-core Xeon 2.33 GHz CPUs running Ubuntu Linux 2.6.32-31 with 16 GB RAM. 
 
