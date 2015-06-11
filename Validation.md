@@ -34,8 +34,8 @@ Each set of graphs (except runtime) includes the following metrics:
  * throughput per second in each direction
 
 Validation Graphs
- * [ValidationGraphsRuntime Runtime]
- * [ValidationGraphsLossless Lossless ] - original, testbed, Full-TCP, One-Way TCP
- * [ValidationGraphsLossy Lossy ] - original, testbed, Full-TCP, One-Way TCP
- * [ValidationGraphsFullLossless Full-TCP Lossless ] - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
- * [ValidationGraphsOnewayLossless One-way TCP Lossless ] - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
+* [Runtime](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsRuntime)
+* [Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsLossless) - original, testbed, Full-TCP, One-Way TCP
+* [Lossy](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsLossy) - original, testbed, Full-TCP, One-Way TCP
+* [Full-TCP Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsFullLossless) - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
+* [One-way TCP Lossless](https://github.com/weiglemc/tmix-ns2/wiki/ValidationGraphsFullLossy) - original, testbed, FIN 1s, FIN 100 ms, FIN 10 ms
